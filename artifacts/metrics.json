@@ -1,0 +1,50 @@
+{
+  "evaluation": "classical baselines on procedurally generated synthetic scenes",
+  "n_images": 32,
+  "image_size": 128,
+  "seed": 42,
+  "noise_sigma": 0.01,
+  "note": "Synthetic scenes (shapes/gradients/texture), NOT crime-scene or surveillance imagery. Wiener uses the true PSF; real footage would need PSF estimation and scores would be lower.",
+  "results": {
+    "gaussian_sigma_2": {
+      "blurred_input": {
+        "psnr_db_mean": 20.857,
+        "psnr_db_std": 1.024,
+        "ssim_mean": 0.5298,
+        "ssim_std": 0.0218
+      },
+      "unsharp_mask": {
+        "psnr_db_mean": 21.916,
+        "psnr_db_std": 0.946,
+        "ssim_mean": 0.4895,
+        "ssim_std": 0.0221
+      },
+      "wiener_true_psf": {
+        "psnr_db_mean": 23.951,
+        "psnr_db_std": 0.951,
+        "ssim_mean": 0.6122,
+        "ssim_std": 0.0268
+      }
+    },
+    "motion_len_15_angle_30": {
+      "blurred_input": {
+        "psnr_db_mean": 19.559,
+        "psnr_db_std": 1.019,
+        "ssim_mean": 0.4875,
+        "ssim_std": 0.0175
+      },
+      "unsharp_mask": {
+        "psnr_db_mean": 19.184,
+        "psnr_db_std": 0.965,
+        "ssim_mean": 0.4026,
+        "ssim_std": 0.0148
+      },
+      "wiener_true_psf": {
+        "psnr_db_mean": 23.447,
+        "psnr_db_std": 0.731,
+        "ssim_mean": 0.5535,
+        "ssim_std": 0.0118
+      }
+    }
+  }
+}

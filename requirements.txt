@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10.0
+# tests
+pytest>=7.4

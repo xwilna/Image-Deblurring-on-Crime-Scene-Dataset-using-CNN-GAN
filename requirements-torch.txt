@@ -1,0 +1,4 @@
+# Optional: only needed for the U-Net/GAN model (src/model.py, src/train.py).
+# Install the CPU or CUDA build appropriate for your machine from
+# https://pytorch.org/get-started/locally/
+torch>=2.0
